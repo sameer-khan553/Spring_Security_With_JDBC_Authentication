@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    password: Sameer@2580
+    url: jdbc:mysql://localhost:3306/sbms27
+    username: root
+
+    spring:
+      jpa:
+      show-sql : true
+
